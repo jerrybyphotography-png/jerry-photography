@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MJM Photography Login</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            /* Blue Gradient Background */
+            background: linear-gradient(135deg, #00b4ff 0%, #33ccff 100%);
+        }
+
+        .container {
+            width: 360px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: relative;
+        }
+
+        /* Yellow Header Tab */
+        .header-tab {
+            background-color: #ffc107;
+            width: 80%;
+            padding: 15px;
+            text-align: center;
+            font-weight: bold;
+            font-size: 13px;
+            letter-spacing: 1px;
+            color: #222;
+            z-index: 2;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        /* White Main Box */
+        .login-card {
+            background: white;
+            width: 100%;
+            padding: 40px 30px;
+            margin-top: -10px; /* Creates the overlap effect */
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            z-index: 1;
+        }
+
+        /* Blue Camera Icon Circle */
+        .profile-icon-circle {
+            background-color: #33aaff;
+            width: 85px;
+            height: 85px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+
+        .profile-icon-circle i {
+            color: white;
+            font-size: 32px;
+        }
+
+        /* Input Group Styling */
+        .input-group {
+            display: flex;
+            width: 100%;
+            margin-bottom: 15px;
+            background-color: #f0f0f0;
+        }
+
+        .icon-box {
+            padding: 12px;
+            background-color: #e0e0e0;
+            color: #666;
+            min-width: 45px;
+            text-align: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        input {
+            border: none;
+            background: transparent;
+            padding: 12px;
+            width: 100%;
+            outline: none;
+            color: #333;
+        }
+
+        /* Footer links (Remember me / Forgot Password) */
+        .options-row {
+            display: flex;
+            justify-content: space-between;
+            width: 100%;
+            font-size: 11px;
+            color: #bbb;
+            margin-top: 5px;
+        }
+
+        .options-row label {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            cursor: pointer;
+        }
+
+        .options-row a {
+            color: #bbb;
+            text-decoration: none;
+            font-style: italic;
+        }
+
+        /* The Dark Blue Login Button */
+        .login-link-btn {
+            background-color: #001a33;
+            color: white;
+            width: 70%;
+            padding: 15px;
+            text-align: center;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 14px;
+            letter-spacing: 2px;
+            margin-top: -8px; /* Button overlap */
+            z-index: 2;
+            transition: background 0.3s;
+            display: block;
+            border: none;
+            cursor: pointer;
+        }
+
+        .login-link-btn:hover {
+            background-color: #003366;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="header-tab">MJM PHOTOGRAPHY LOGIN</div>
+        
+        <div class="login-card">
+            <div class="profile-icon-circle">
+                <i class="fas fa-camera"></i>
+            </div>
+
+            <div class="input-group">
+                <div class="icon-box"><i class="fas fa-user"></i></div>
+                <input type="text" placeholder="Name">
+            </div>
+
+            <div class="input-group">
+                <div class="icon-box"><i class="fas fa-phone"></i></div>
+                <input type="text" placeholder="Number">
+            </div>
+
+            <div class="options-row">
+                <label><input type="checkbox" checked> Remember me</label>
+                <a href="https://wa.link/x097og">📞Contact Us </a>
+            </div>
+        </div>
+        
+        <a href="https://sites.super.myninja.ai/6fc12578-a5bb-408f-8df4-cd0c320545c2/25961131/index.html" class="login-link-btn">
+            submit
+        </a>
+    </div>
+
+</body>
+</html>
